@@ -1,3 +1,3 @@
 Welcome to the Data61 Capstone 2016 wiki!
 
-Data61 is building a web application to connect data from multiples sources--including government agencies, publicly available datasets such as OpenStreetMaps, and social media--and presenting this data in a useful way to end users. We hope to incorporate new data sets that will be presented on the map. We also will be incorporating a visualization aspect to help tourists with trip planning.
+Data61 is building a web application to connect data from multiples sources --including government agencies, publicly available datasets and social media-- and presenting this data in a useful way to end users, for example visualize it online using Google Maps, OpenStreetMaps and Australia's national map. We hope to incorporate new data sets that will be presented on the map. We also will be incorporating a visualization aspect to help tourists with trip planning.
