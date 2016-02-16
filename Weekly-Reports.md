@@ -5,3 +5,6 @@ https://myndsu-my.sharepoint.com/personal/rachelle_clayton_ndsu_edu/_layouts/15/
 
 2/5/16:
 https://docs.google.com/document/d/13Y5HEUyfhdmoveA0UZFkEnvJjA4CZ-xJolwCFdXfz_8/edit?usp=sharing
+
+2/12/16: 
+https://docs.google.com/document/d/1D8z1ZRUFtqH_8sAiNJju0ulVfUeqfe9gU4NqaFUu_GM/edit?usp=sharing
