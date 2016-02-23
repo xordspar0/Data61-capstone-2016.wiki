@@ -3,3 +3,4 @@ Weekly Reports:
 * [Jan 29](https://docs.google.com/document/d/10P74NoPL3iasxFJ9UBRXctGCl1WuLiVOlIEr18HhlEk/edit?usp=sharing)
 * [Feb 5](https://docs.google.com/document/d/13Y5HEUyfhdmoveA0UZFkEnvJjA4CZ-xJolwCFdXfz_8/edit?usp=sharing)
 * [Feb 12](https://docs.google.com/document/d/1D8z1ZRUFtqH_8sAiNJju0ulVfUeqfe9gU4NqaFUu_GM/edit?usp=sharing)
+* [Feb 19](https://docs.google.com/document/d/1XXYEW5n1HUmmubyTR9IvH9pS5ZGpTb0deWVM6OixfOk/edit?usp=sharing)
